@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>梦幻西游 - 合宠打书模拟器</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>🐉 梦幻西游合宠打书模拟器</h1>
+            <p class="subtitle">体验五行相生相克，打造你的专属神宠</p>
+        </header>
+
+        <!-- 统计信息 -->
+        <div id="stats" class="stats-bar">
+            <div class="stat-item">
+                <span class="stat-num">0</span>
+                <span class="stat-label">宠物数量</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-num">0</span>
+                <span class="stat-label">平均评分</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-num">0</span>
+                <span class="stat-label">技能书</span>
+            </div>
+        </div>
+
+        <!-- 主要内容区 -->
+        <div class="main-content">
+            <!-- 左侧：宠物列表 -->
+            <div class="left-panel">
+                <div class="panel-header">
+                    <h2>📦 我的宠物</h2>
+                    <button id="generate-pet-btn" class="btn btn-secondary">生成新宠物</button>
+                </div>
+                <p class="hint">点击选择2只宠物进行合成</p>
+                <div id="pet-list" class="pet-grid">
+                    <!-- 宠物卡片将在这里动态生成 -->
+                </div>
+                <button id="fusion-btn" class="fusion-btn" disabled>选择2只宠物</button>
+            </div>
+
+            <!-- 右侧：功能面板 -->
+            <div class="right-panel">
+                <!-- 标签导航 -->
+                <div class="tabs">
+                    <button class="tab-btn active" data-tab="skill-books-tab">📚 技能书</button>
+                    <button class="tab-btn" data-tab="five-elements-tab">☯️ 五行系统</button>
+                    <button class="tab-btn" data-tab="history-tab">📜 历史记录</button>
+                </div>
+
+                <!-- 技能书面板 -->
+                <div id="skill-books-tab" class="tab-content active">
+                    <div class="panel-section">
+                        <h3>技能书仓库</h3>
+                        <p class="hint">点击技能书可给宠物打书</p>
+                        <div id="skill-books" class="skill-books-container">
+                            <!-- 技能书将在这里动态生成 -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 五行系统面板 -->
+                <div id="five-elements-tab" class="tab-content">
+                    <div class="panel-section">
+                        <h3>五行系统说明</h3>
+                        <div id="five-elements-info">
+                            <!-- 五行说明将在这里动态生成 -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 历史记录面板 -->
+                <div id="history-tab" class="tab-content">
+                    <div class="panel-section">
+                        <h3>操作历史</h3>
+                        <div id="history-list" class="history-container">
+                            <!-- 历史记录将在这里动态生成 -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 页脚 -->
+        <footer class="footer">
+            <p>梦幻西游合宠打书模拟器 | 纯前端实现，仅供学习交流</p>
+            <p>五行相生：金→水→木→火→土→金 | 五行相克：金→木→土→水→火→金</p>
+        </footer>
+    </div>
+
+    <!-- 结果弹窗 -->
+    <div id="result-modal" class="modal">
+        <div class="modal-content">
+            <span id="modal-close" class="modal-close">&times;</span>
+            <div id="result-content">
+                <!-- 结果内容将在这里动态生成 -->
+            </div>
+        </div>
+    </div>
+
+    <!-- 引入脚本 -->
+    <script src="js/utils.js"></script>
+    <script src="js/fiveElements.js"></script>
+    <script src="js/skill.js"></script>
+    <script src="js/pet.js"></script>
+    <script src="js/fusion.js"></script>
+    <script src="js/book.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

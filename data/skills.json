@@ -1,0 +1,249 @@
+{
+  "skills": [
+    {
+      "id": 1,
+      "name": "必杀",
+      "type": "attack",
+      "rarity": "normal",
+      "description": "物理攻击时增加10%暴击率",
+      "weight": 100
+    },
+    {
+      "id": 2,
+      "name": "高级必杀",
+      "type": "attack",
+      "rarity": "advanced",
+      "description": "物理攻击时增加20%暴击率",
+      "weight": 30
+    },
+    {
+      "id": 3,
+      "name": "连击",
+      "type": "attack",
+      "rarity": "normal",
+      "description": "物理攻击时有30%概率追加一次攻击",
+      "weight": 100
+    },
+    {
+      "id": 4,
+      "name": "高级连击",
+      "type": "attack",
+      "rarity": "advanced",
+      "description": "物理攻击时有55%概率追加一次攻击",
+      "weight": 30
+    },
+    {
+      "id": 5,
+      "name": "吸血",
+      "type": "recovery",
+      "rarity": "normal",
+      "description": "物理攻击时回复伤害值20%的气血",
+      "weight": 80
+    },
+    {
+      "id": 6,
+      "name": "高级吸血",
+      "type": "recovery",
+      "rarity": "advanced",
+      "description": "物理攻击时回复伤害值30%的气血",
+      "weight": 25
+    },
+    {
+      "id": 7,
+      "name": "神佑复生",
+      "type": "special",
+      "rarity": "advanced",
+      "description": "死亡时有30%概率复活并恢复50%气血",
+      "weight": 15
+    },
+    {
+      "id": 8,
+      "name": "高级神佑复生",
+      "type": "special",
+      "rarity": "super",
+      "description": "死亡时有50%概率复活并恢复100%气血",
+      "weight": 5
+    },
+    {
+      "id": 9,
+      "name": "防御",
+      "type": "defense",
+      "rarity": "normal",
+      "description": "增加自身防御力10%",
+      "weight": 120
+    },
+    {
+      "id": 10,
+      "name": "高级防御",
+      "type": "defense",
+      "rarity": "advanced",
+      "description": "增加自身防御力20%",
+      "weight": 35
+    },
+    {
+      "id": 11,
+      "name": "反击",
+      "type": "attack",
+      "rarity": "normal",
+      "description": "被物理攻击时有15%概率反击",
+      "weight": 100
+    },
+    {
+      "id": 12,
+      "name": "高级反击",
+      "type": "attack",
+      "rarity": "advanced",
+      "description": "被物理攻击时有30%概率反击",
+      "weight": 30
+    },
+    {
+      "id": 13,
+      "name": "强力",
+      "type": "attack",
+      "rarity": "normal",
+      "description": "增加物理伤害结果10%",
+      "weight": 90
+    },
+    {
+      "id": 14,
+      "name": "高级强力",
+      "type": "attack",
+      "rarity": "advanced",
+      "description": "增加物理伤害结果20%",
+      "weight": 28
+    },
+    {
+      "id": 15,
+      "name": "法术暴击",
+      "type": "magic",
+      "rarity": "normal",
+      "description": "法术攻击时增加10%暴击率",
+      "weight": 80
+    },
+    {
+      "id": 16,
+      "name": "高级法术暴击",
+      "type": "magic",
+      "rarity": "advanced",
+      "description": "法术攻击时增加20%暴击率",
+      "weight": 22
+    },
+    {
+      "id": 17,
+      "name": "法术连击",
+      "type": "magic",
+      "rarity": "normal",
+      "description": "法术攻击时有25%概率追加一次攻击",
+      "weight": 80
+    },
+    {
+      "id": 18,
+      "name": "高级法术连击",
+      "type": "magic",
+      "rarity": "advanced",
+      "description": "法术攻击时有45%概率追加一次攻击",
+      "weight": 22
+    },
+    {
+      "id": 19,
+      "name": "敏捷",
+      "type": "special",
+      "rarity": "normal",
+      "description": "增加自身速度10%",
+      "weight": 100
+    },
+    {
+      "id": 20,
+      "name": "高级敏捷",
+      "type": "special",
+      "rarity": "advanced",
+      "description": "增加自身速度20%",
+      "weight": 30
+    },
+    {
+      "id": 21,
+      "name": "招架",
+      "type": "defense",
+      "rarity": "normal",
+      "description": "有15%概率躲避物理攻击",
+      "weight": 100
+    },
+    {
+      "id": 22,
+      "name": "高级招架",
+      "type": "defense",
+      "rarity": "advanced",
+      "description": "有25%概率躲避物理攻击",
+      "weight": 30
+    },
+    {
+      "id": 23,
+      "name": "幸运",
+      "type": "special",
+      "rarity": "normal",
+      "description": "减少受到的暴击伤害50%",
+      "weight": 90
+    },
+    {
+      "id": 24,
+      "name": "高级幸运",
+      "type": "special",
+      "rarity": "advanced",
+      "description": "完全免疫暴击",
+      "weight": 25
+    },
+    {
+      "id": 25,
+      "name": "鬼魂术",
+      "type": "special",
+      "rarity": "normal",
+      "description": "死亡5回合后自动复活",
+      "weight": 70
+    },
+    {
+      "id": 26,
+      "name": "高级鬼魂术",
+      "type": "special",
+      "rarity": "advanced",
+      "description": "死亡3回合后自动复活，且不受异常状态影响",
+      "weight": 20
+    },
+    {
+      "id": 27,
+      "name": "驱鬼",
+      "type": "attack",
+      "rarity": "normal",
+      "description": "对鬼魂类目标伤害增加50%",
+      "weight": 80
+    },
+    {
+      "id": 28,
+      "name": "高级驱鬼",
+      "type": "attack",
+      "rarity": "advanced",
+      "description": "对鬼魂类目标伤害增加100%",
+      "weight": 22
+    },
+    {
+      "id": 29,
+      "name": "感知",
+      "type": "special",
+      "rarity": "normal",
+      "description": "可以攻击隐身目标",
+      "weight": 90
+    },
+    {
+      "id": 30,
+      "name": "高级感知",
+      "type": "special",
+      "rarity": "advanced",
+      "description": "可以攻击隐身目标，命中率提高10%",
+      "weight": 25
+    }
+  ],
+  "rarityWeights": {
+    "normal": 70,
+    "advanced": 25,
+    "super": 5
+  }
+}

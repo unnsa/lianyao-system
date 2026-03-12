@@ -1,0 +1,53 @@
+{
+  "pet": {
+    "minSkills": 1,
+    "maxSkills": 12,
+    "baseSkillSlots": 4,
+    "maxSkillSlots": 12,
+    "growthRateRange": [1.100, 1.300],
+    "qualificationRange": {
+      "attack": [800, 1600],
+      "defense": [800, 1600],
+      "health": [2000, 5000],
+      "mana": [1500, 3000],
+      "speed": [800, 1500]
+    }
+  },
+  "fusion": {
+    "skillInheritBaseRate": 0.6,
+    "skillInheritBonusPerSlot": 0.05,
+    "qualificationVariance": 0.1,
+    "growthRateVariance": 0.05,
+    "fiveElements": {
+      "synergyBonus": 0.15,
+      "clashPenalty": 0.15
+    }
+  },
+  "book": {
+    "baseSuccessRate": 0.8,
+    "coverExistingRate": 0.7,
+    "newSlotRate": 0.3,
+    "rarityModifier": {
+      "normal": 1.0,
+      "advanced": 0.8,
+      "super": 0.6
+    }
+  },
+  "fiveElements": {
+    "elements": ["金", "木", "水", "火", "土"],
+    "generation": {
+      "金": "水",
+      "水": "木",
+      "木": "火",
+      "火": "土",
+      "土": "金"
+    },
+    "restriction": {
+      "金": "木",
+      "木": "土",
+      "土": "水",
+      "水": "火",
+      "火": "金"
+    }
+  }
+}
